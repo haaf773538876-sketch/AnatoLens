@@ -40,3 +40,10 @@ Videos/
 overlay_test.png
 main_backup.py
 main_before_live_overlay.py
+
+# Intermediate local assets and helper scripts
+assets/lungs.png
+assets/lungs_transparent.png
+GITHUB_SETUP.md
+make_lungs_transparent.py
+test_droidcam_index.py
