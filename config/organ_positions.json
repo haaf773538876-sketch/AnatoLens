@@ -1,0 +1,28 @@
+
+{
+  "coordinate_system": {
+    "type": "normalized_torso",
+    "u_axis": "subject_left_to_subject_right",
+    "v_axis": "shoulders_to_hips"
+  },
+  "organs": {
+    "heart": {
+      "u": 0.43,
+      "v": 0.38,
+      "width_ratio": 0.30,
+      "height_ratio": 0.34
+    },
+    "lungs": {
+      "u": 0.50,
+      "v": 0.38,
+      "width_ratio": 0.82,
+      "height_ratio": 0.55
+    },
+    "liver": {
+      "u": 0.69,
+      "v": 0.64,
+      "width_ratio": 0.45,
+      "height_ratio": 0.30
+    }
+  }
+}
